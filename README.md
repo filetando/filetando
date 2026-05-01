@@ -25,10 +25,10 @@ Buscando oportunidades em **Análise de Dados** ou **Engenharia de Dados**.
 
 | Projeto | Área | Stack |
 |--------|------|-------|
-| [Alavancagem de Dados no Azure](#) | Engenharia de Dados | ADF · Databricks · Data Lake · Power BI |
 | [Segmentação Semântica de Veículos](#) | Machine Learning | PyTorch · U-Net · ResNet-50 · OpenCV |
+| [Impacto dos Modelos de Trabalho](https://github.com/filetando/impacto_modelo_trabalho) | Análise de Dados | Python · Pandas · Matplotlib |
 | [Análise Estratégica — Campanha Gold](#) | Análise de Dados | Python · Pandas · Seaborn |
-| [Impacto dos Modelos de Trabalho](#) | Análise de Dados | Python · Pandas · Matplotlib |
+| [Alavancagem de Dados no Azure](#) | Engenharia de Dados | ADF · Databricks · Data Lake · Power BI |
 
 ---
 
